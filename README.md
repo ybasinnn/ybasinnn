@@ -1,69 +1,33 @@
 <h1 align="center">Hi 👋, I'm Yordan</h1>
-<h3 align="center">
-I’ve been working in system administration and DevOps for the past four years. 
-Currently, I focus on building and improving monitoring and observability solutions. 
-I’m passionate about designing scalable cloud architectures and solving complex infrastructure challenges.
-</h3>
+<h3 align="center">DevOps Engineer · Monitoring & Observability</h3>
 
-- 🌱 I’m currently learning **Docker, CI/CD, GitOps, Kubernetes, ArgoCD, AWS**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/yordan-basin-b66222373/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/yordan-basin-b66222373/" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-
-<p align="left"><strong>☁️ Cloud Providers</strong></p>
-<p align="left">
-  <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> 
-  </a>
-  <a href="https://www.digitalocean.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/digitalocean/digitalocean-icon.svg" alt="digitalocean" width="40" height="40"/> 
+<p align="center">
+  <a href="https://www.linkedin.com/in/yordan-basin-b66222373/" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="Connect with Yordan on LinkedIn" />
   </a>
 </p>
 
-<p align="left"><strong>🔁 CI/CD</strong></p>
-<p align="left">
-  <a href="https://github.com/features/actions" target="_blank" rel="noreferrer"> 
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" alt="github actions" width="40" height="40"/> 
-  </a>
-</p>
+---
 
-<p align="left"><strong>⚙️ IaC and Configuration Management</strong></p>
-<p align="left">
-  <a href="https://www.terraform.io/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original-wordmark.svg" alt="terraform" width="40" height="40"/> 
-  </a>
-  <a href="https://www.ansible.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ansible/ansible-original.svg" alt="ansible" width="40" height="40"/> 
-  </a>
-</p>
+### 🧑‍💻 About me
 
-<p align="left"><strong>📦 Containers</strong></p>
-<p align="left">
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> 
-  </a>
-</p>
+I've spent the last **4 years** in system administration and DevOps. These days my focus is on **monitoring and observability**: building systems that are easy to understand, quick to debug and reliable in production. I enjoy designing **scalable cloud architectures** and working through complex infrastructure problems.
 
-<p align="left"><strong>📊 Monitoring & Observability</strong></p>
-<p align="left">
-  <a href="https://grafana.com" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> 
-  </a>
-</p>
+- 🔭 **Working on:** monitoring and observability solutions
+- 🌱 **Learning:** Kubernetes, ArgoCD and GitOps workflows
+- 📈 **Deepening:** AWS, Docker and CI/CD pipelines
+- 💬 **Ask me about:** Linux, automation, Infrastructure as Code
+- 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/yordan-basin-b66222373/)
 
-<p align="left"><strong>💻 OS & Scripting</strong></p>
-<p align="left">
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> 
-  </a>
-  <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> 
-  </a>
-  <a href="https://www.python.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> 
-  </a>
-</p>
+---
+
+### 🛠️ Tech stack
+
+| Area | Tools |
+| :--- | :--- |
+| ☁️ **Cloud** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" title="AWS" width="40" height="40"/> <img src="https://www.vectorlogo.zone/logos/digitalocean/digitalocean-icon.svg" alt="DigitalOcean" title="DigitalOcean" width="40" height="40"/> |
+| 🔁 **CI/CD** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" title="GitHub Actions" width="40" height="40"/> |
+| ⚙️ **IaC & Config Management** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original-wordmark.svg" alt="Terraform" title="Terraform" width="40" height="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ansible/ansible-original.svg" alt="Ansible" title="Ansible" width="40" height="40"/> |
+| 📦 **Containers** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" title="Docker" width="40" height="40"/> |
+| 📊 **Monitoring & Observability** | <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="Grafana" title="Grafana" width="40" height="40"/> |
+| 💻 **OS & Scripting** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="40" height="40"/> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="Bash" title="Bash" width="40" height="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40"/> |
